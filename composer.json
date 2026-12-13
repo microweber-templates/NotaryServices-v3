@@ -1,6 +1,6 @@
 {
     "name": "microweber-templates/notaryservices",
-    "description": "NotaryServices \u2014 a thin child of the Base template.",
+    "description": "NotaryServices — a thin child of the Base template.",
     "type": "microweber-template",
     "authors": [
         {
@@ -16,11 +16,6 @@
         "child",
         "base"
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\NotaryServices\\": ""
-        }
-    },
     "extra": {
         "preview_url": "https://templates.microweber.com/notaryservices/public"
     },
