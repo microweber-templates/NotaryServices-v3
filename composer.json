@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/notaryservices/public"
+        "preview_url": "https://templates.microweber.com/notaryservices/public",
+        "target-dir": "NotaryServices"
     },
-    "target-dir": "NotaryServices"
+    "license": "MIT"
 }
