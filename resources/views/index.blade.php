@@ -102,7 +102,7 @@
             line-height: 1;
             color: #fff;
         }
-        .map { height: 400px; border-radius: 0; margin: 0 0 8px; }
+        .map { height: 400px; border-radius: 0; margin: 0 0 8px; object-fit: cover; display: block; width: 100%; }
         form label { display: block; font-size: 16px; font-weight: 400; margin: 16px 0; }
         form .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
         form button { font-weight: 400; height: 50px; border-radius: 1px; background: rgb(189, 151, 0); }
@@ -222,7 +222,7 @@
             <div class="wrap">
                 <h2>Book an appointment</h2>
                 <p class="intro">Priority is given to visitors who have arranged an appointment.<br>Fill the form, and our secretary will contact you to confirm.</p>
-                <iframe class="map" title="Map" src="https://maps.google.com/maps?q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;z=14&amp;t=roadmap&amp;output=embed"></iframe>
+                <img class="map" alt="Map of One Infinite Loop, Cupertino" src="{{ template_asset('img/map-cupertino.jpg') }}">
                 <div class="facts">
                     <article>
                         <span class="ico" aria-hidden="true"><i class="mw-micon-Map2"></i></span>
