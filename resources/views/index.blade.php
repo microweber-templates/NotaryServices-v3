@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
     <link rel="stylesheet" href="{{ template_asset('css/notary.css') }}">
+    <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
     <style>
         .wordmark {
             color: rgb(189, 151, 0);
@@ -89,6 +90,17 @@
             display: flex; align-items: center; justify-content: center;
         }
         .ico svg { width: 24px; height: 24px; display: block; }
+        .ico .mw-micon-Map2,
+        .ico .mw-micon-Network,
+        .ico .mw-micon-Map2:before,
+        .ico .mw-micon-Network:before {
+            font-family: icomoon;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 24px;
+            line-height: 1;
+            color: #fff;
+        }
         .map { height: 400px; border-radius: 0; margin: 0 0 8px; }
         form label { display: block; font-size: 16px; font-weight: 400; margin: 16px 0; }
         form .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -179,7 +191,7 @@
                 <iframe class="map" title="Map" src="https://maps.google.com/maps?q=1+Infinite+Loop+in+Cupertino%2C+California%2C+United+States.&amp;z=17&amp;t=roadmap&amp;output=embed"></iframe>
                 <div class="facts">
                     <article>
-                        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"></path></svg></span>
+                        <span class="ico" aria-hidden="true"><i class="mw-micon-Map2"></i></span>
                         <div>
                             <h3>Our Address</h3>
                             <p>A108 Adam Street, New York, NY 535022</p>
@@ -200,7 +212,7 @@
                         </div>
                     </article>
                     <article>
-                        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 11h-4V7h2v4h2z"></path></svg></span>
+                        <span class="ico" aria-hidden="true"><i class="mw-micon-Network"></i></span>
                         <div>
                             <h3>Opening Hours</h3>
                             <p>Mon-Sat: 11AM - 23PM;<br>Sunday: Closed</p>
