@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
     <link rel="stylesheet" href="{{ template_asset('css/notary.css') }}">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
+    <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
     <style>
         .wordmark {
             color: rgb(189, 151, 0);
@@ -136,6 +137,39 @@
             .site-footer ul { flex-wrap: wrap; justify-content: center; }
             .site-footer small { text-align: center; }
         }
+        #to-top {
+            position: fixed;
+            right: 30px;
+            bottom: 70px;
+            z-index: 99;
+            display: none;
+            width: 48px;
+            height: 48px;
+            box-sizing: border-box;
+            padding: 12px 15px;
+            margin: 0;
+            border: none;
+            border-radius: 0;
+            background: rgb(189, 151, 0);
+            color: rgb(255, 255, 255);
+            opacity: 0.4;
+            cursor: pointer;
+            line-height: 24px;
+            font-size: 16px;
+            text-align: center;
+        }
+        #to-top .mdi,
+        #to-top .mdi:before {
+            font-family: "Material Design Icons";
+            font-style: normal;
+            font-weight: normal;
+            font-size: 18px;
+            line-height: 1;
+            color: rgb(255, 255, 255);
+        }
+        @media (max-width: 700px) {
+            #to-top { display: none !important; }
+        }
     </style>
 </head>
 <body class="NotaryServices">
@@ -188,7 +222,7 @@
             <div class="wrap">
                 <h2>Book an appointment</h2>
                 <p class="intro">Priority is given to visitors who have arranged an appointment.<br>Fill the form, and our secretary will contact you to confirm.</p>
-                <iframe class="map" title="Map" src="https://maps.google.com/maps?q=1+Infinite+Loop+in+Cupertino%2C+California%2C+United+States.&amp;z=17&amp;t=roadmap&amp;output=embed"></iframe>
+                <iframe class="map" title="Map" src="https://maps.google.com/maps?q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;z=14&amp;t=roadmap&amp;output=embed"></iframe>
                 <div class="facts">
                     <article>
                         <span class="ico" aria-hidden="true"><i class="mw-micon-Map2"></i></span>
@@ -275,5 +309,21 @@
         </div>
         <small>© All Rights Reserved.</small>
     </footer>
+    <button id="to-top" class="btn btn-primary btn-square" type="button" aria-label="Up"><i class="mdi mdi-arrow-up mdi-18px lh-1 m-0"></i></button>
+    <script>
+        (function () {
+            var btn = document.getElementById('to-top');
+            if (!btn) return;
+            var paint = function () {
+                if (window.innerWidth <= 700) return;
+                btn.style.display = window.scrollY > 0 ? 'block' : 'none';
+            };
+            document.addEventListener('scroll', paint, { passive: true });
+            btn.addEventListener('click', function () {
+                document.documentElement.style.scrollBehavior = 'auto';
+                window.scrollTo(0, 0);
+            });
+        })();
+    </script>
 </body>
 </html>
