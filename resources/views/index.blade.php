@@ -176,7 +176,7 @@
     <header class="site-header">
         <div class="wrap">
             <a class="wordmark" href="#top">Notary Services</a>
-            <a class="book" href="#appointment">Book an apointment</a>
+            <a class="book" href="#appointment">Book an appointment</a>
         </div>
     </header>
 
@@ -212,7 +212,7 @@
                         <li>Many states in the Middle East ask for Foreign and Commonwealth Office and consular legalisation and most operate a system in which document must be left for at least a day or more with the consulate before it can be returned.</li>
                         <li>Legalisation at Foreign and Commonwealth Office and at foreign consulates and embassies</li>
                         <li>Verify education certificates/professional qualifications for emigration or working overseas</li>
-                        <li>Many states in the Middle East ask for Foreign and Commonwealth Office and consular legalisation and most operate a system in which document must be left for at least a day or more with the consulate before it can be returned.</li>
+                        <li>Certifying copies of documents, powers of attorney and company records for use abroad</li>
                     </ul>
                 </div>
             </div>
@@ -249,7 +249,7 @@
                         <span class="ico" aria-hidden="true"><i class="mw-micon-Network"></i></span>
                         <div>
                             <h3>Opening Hours</h3>
-                            <p>Mon-Sat: 11AM - 23PM;<br>Sunday: Closed</p>
+                            <p>Mon-Sat: 11AM - 11PM;<br>Sunday: Closed</p>
                         </div>
                     </article>
                 </div>
